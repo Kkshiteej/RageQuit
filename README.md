@@ -1,0 +1,2 @@
+# RageQuit
+prompt craft codes
